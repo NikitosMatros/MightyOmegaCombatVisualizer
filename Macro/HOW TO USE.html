@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MightyOmegaCombatVisualizer - How to use</title><style>
+body{background:#1a1a1a;color:#e1e1e1;font:16px/1.55 "Segoe UI",sans-serif;max-width:860px;margin:0 auto;padding:30px 24px 60px}
+h1,h2,h3{font-family:Bahnschrift,"Segoe UI";line-height:1.25}h2{margin-top:44px;border-bottom:1px solid #444;padding-bottom:6px}img{max-width:100%;display:block;margin:16px 0}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #444;padding:7px 10px;text-align:left;vertical-align:top}th{background:#282828}code{background:#282828;padding:1px 5px}
+.note{background:#282828;padding:10px 14px}.mark{color:#9a9a9a}a{color:#78dc82}</style></head><body>
+<h1>MightyOmegaCombatVisualizer: how to use</h1><p class="mark">Made by Durochka. Based on the Super Special Anvers MightyOmegaCombatVisualizer.</p>
+
+<h2>Start</h2><ol>
+<li>You need <b>AutoHotkey v1.1</b>.</li>
+<li>Double-click <code>MightyOmegaCombatVisualizer.ahk</code>. Keep the <code>files</code> folder next to it.</li>
+<li>The settings open the first time. Later, press <b>F6</b> in game or use the tray icon.</li>
+<li>Open <b>Screen check</b> with the game visible behind it. HP, stamina, hunger and skill slots should all be found.</li></ol>
+<p class="note">Press <b>F7</b> to pause before you type in chat or enter numbers in a shop. Everything saves by itself. This version never updates itself.</p>
+
+<h2>Keys and main features</h2>
+<table><tr><th>Key</th><th>What it does</th></tr>
+<tr><td>Left click (hold)</td><td>Hold M1: clicks again and again at the interval you set</td></tr>
+<tr><td>W (hold)</td><td>Auto run: does the double tap for you</td></tr>
+<tr><td>Q (hold)</td><td>Hold Q: repeats Q</td></tr><tr><td>Mouse 5</td><td>Fast left clicks</td></tr>
+<tr><td>F6 / F7</td><td>Settings / pause</td></tr></table>
+<p>In <b>Features</b> each one can be switched off or set to <b>Toggle</b> (press once for on, again for off). To switch Hold M1 on and off while you play, set a key for it in <b>Features</b> under <b>On / off keys</b>. Change any key in <b>Keys</b>: click it, then press the new key. Esc clears it. FM1 and FM2 on one key are there too.</p>
+
+<h2>Quickswap back to your style</h2><img src="guide/skills.png" alt="The Skills page"><ol>
+<li>In <b>Skills</b>, set <b>Your style is on key</b> to the slot of your fighting style.</li>
+<li>Switch on <b>Back to your style</b>. After a skill you go back by yourself. <b>Auto use</b> also clicks the skill for you.</li>
+<li><b>Never go back after these</b> is the whitelist. Click the numbers of the skills that should stay in your hand.</li>
+<li>Under <b>Quickswap keys</b> you can set a key that goes to your style right now, and one that switches quickswap on and off.</li></ol>
+<p>If a skill gets cancelled, raise <b>Back to the style after the click</b>. If you pick another slot yourself, the macro leaves you there.</p>
+
+<h2>What you see in game</h2><p>Everything on screen is off at first. Switch on the parts you want in the settings.</p><img src="guide/display.png" alt="Sample of the display">
+<ul><li><b>Counters at shift lock:</b> both cooldowns (FM1 parry, FM2 counter) next to the crosshair. They show while shift lock keeps the pointer in the middle. If they do not show, go to <b>On screen</b>, click <b>Edit</b> next to them and switch off <b>Shift lock only</b>.</li>
+<li><b>Next to you:</b> HP, stamina and hunger as upright bars. They hide when full; change that with <b>Hide if full</b>.</li>
+<li>FM1 can show two times, such as <code>3.2 / 11.2</code>: ready in 3.2 s if you hit, in 11.2 s if you missed.</li></ul>
+<p>To move things, open <b>On screen</b>, click <b>Move with the mouse</b> and drag them. Click <b>Done moving</b> after.</p>
+
+<h2>Colours</h2><img src="guide/colours.png" alt="The Colours page">
+<p>Open <b>Colours</b> and click a scheme. It recolours the whole menu at once. The bars in game keep the colours of Mighty Omega.</p>
+<ul><li><b>Your own colours:</b> click a colour to change that part of the menu. You see it right away.</li>
+<li><b>Colours in game:</b> the bars, counters and text over the game. The <b>left end</b> colours set where a bar starts to fade.</li></ul>
+<h3>Make your own theme</h3><img src="guide/custom.png" alt="A custom theme with its own picture"><ol>
+<li>Pick a scheme and change colours, fonts and pictures as you like. They stay, even without saving a theme.</li>
+<li>Click <b>Save as my own theme</b> to be able to switch back to this look later. It appears as "My theme 1". Click its name to rename it.</li>
+<li>After more changes, click <b>Save</b> next to it. <b>Undo</b> goes back to the last saved version.</li></ol>
+<p><b>MIGHTY OMEGA</b> is built in and cannot be overwritten. Click <b>Use</b> next to it to get the normal look back.</p>
+<h3>Use your own picture</h3><img src="guide/pictures.png" alt="The picture settings of a theme"><ul>
+<li><b>Background of the menu:</b> click <b>Choose</b> and pick a PNG, JPG, BMP or GIF. 780 x 620 pixels fits exactly; others are cropped. Raise <b>Darken the background</b> if the text is hard to read.</li>
+<li><b>Frame:</b> a PNG that goes around the boxes and the window. Draw a border and leave the middle empty, for example 280 x 60 pixels. The corners keep their size and the edges stretch. Set <b>Corner size</b> to the size of one corner in pixels.</li>
+<li><b>Pictures over the game:</b> on the <b>Pictures</b> page, up to 6.</li></ul>
+<p>The macro copies your picture to <code>files\pictures</code>, so you can move the original.</p>
+<h3>Fonts</h3><p>Type the name of any installed font. For a font that is not installed, put its TTF or OTF in <code>files\fonts</code> and restart the macro.</p>
+<h3>Share a theme</h3><p>Click <b>Open themes folder</b> and send the <code>.ini</code> with the theme's name, plus its pictures from <code>files\pictures</code>. The other person puts them in the same folders and reopens the settings.</p>
+
+<h2>Macro guard (Discord alerts)</h2><ol>
+<li>In Discord: channel settings, Integrations, Webhooks, New Webhook, Copy URL.</li>
+<li>In <b>While away</b> click <b>Paste link</b>, then <b>Send a test</b>.</li>
+<li>Switch on <b>Macro guard</b> and choose what to be told about: losing HP, training stopped, or out of the game.</li></ol>
+<p class="note">Alerts include a picture of the whole game window, with chat. Keep the webhook link private: anyone who has it can post in your channel. Do not share <code>files\mo_macro.ini</code>, the link is in it.</p>
+<p><b>Anti-AFK</b> on the same page clicks in the game every 10 minutes. The game must not be minimized.</p>
+
+<h2>Everything else</h2><ul>
+<li><b>Macros:</b> build steps by hand or record them in game (F6 stops). Copy code shares one macro.</li>
+<li><b>Rules:</b> walk or press a key when HP or stamina is low.</li><li><b>Warnings:</b> hunger and sweat signs, also spoken.</li>
+<li><b>Profiles:</b> several complete sets of settings. Each remembers its own theme.</li></ul>
+
+<h2>If something does not work</h2><ul>
+<li><b>No bars or cooldowns:</b> use Screen check. Nothing may cover the bars at the top left or the hotbar.</li>
+<li><b>Keys do nothing:</b> look for the PAUSED sign and press F7. If Roblox runs as administrator, start the macro as administrator too.</li>
+<li><b>Start over:</b> close the macro and rename <code>files\mo_macro.ini</code>. This resets all settings of Main, also the webhook.</li></ul>
+<p class="mark">Made by Durochka.</p></body></html>
